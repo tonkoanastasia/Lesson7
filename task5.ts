@@ -2,19 +2,19 @@
 // Написать функцию, которая разворачивает вложенные массивы в один
 
 const array = [1, [2, 3], [4], 5, [6, 7, 8]];
-function oneArray(arr: any[]) {
-  const simpleArray = [];
+function simpleArray(arr: any[]) {
+  const newArray = [];
   for (const value of arr) {
     if (Array.isArray(value)) {
       for (const subvalue of value) {
-        simpleArray.push(subvalue);
+        newArray.push(subvalue);
       }
     } else {
-      simpleArray.push(value);
+      newArray.push(value);
     }
   }
-  return simpleArray;
+  return newArray;
 }
-console.log(oneArray(array));
+console.log(simpleArray(array));
 
 //const result = [1, 2, 3, 4, 5, 6, 7, 8];
